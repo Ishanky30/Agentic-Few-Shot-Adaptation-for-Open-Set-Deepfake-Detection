@@ -1,0 +1,1 @@
+# Agentic-Few-Shot-Adaptation-for-Open-Set-Deepfake-Detection
